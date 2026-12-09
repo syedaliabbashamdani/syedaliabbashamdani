@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="github-profile-banner.png" width="100%" alt="Syed Ali Abbas - AI Automation Developer">
+</p>
+
 # 👋 Hi, I'm Syed Ali Abbas
 
 ### 🤖 AI Automation Developer | n8n Specialist
