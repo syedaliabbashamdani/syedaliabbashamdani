@@ -168,8 +168,8 @@ I can help you design and build a custom workflow around your business requireme
 
 ### 📌 Portfolio
 
-**Notion Portfolio:** Coming Soon
+**Notion Portfolio:** https://respected-paw-748.notion.site/Syed-Ali-Abbas-AI-Automation-Portfolio-412478c5700780749616f76836cb155c?pvs=149
 
 **Fiverr:** Coming Soon
 
-**Contact:** Available through GitHub
+**Contact:** itsmesyedali3@gmail.com
